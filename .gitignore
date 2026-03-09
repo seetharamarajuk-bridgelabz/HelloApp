@@ -1,3 +1,13 @@
+# Maven build output
+target/
+
+# IDE settings
+.settings/
+.project
+.classpath
+.factorypath
+.vscode/
+
 # Compiled class file
 *.class
 
